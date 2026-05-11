@@ -20,10 +20,10 @@
 #include <Wire.h>
 #include "Adafruit_VL53L1X.h"
 
-#define XSHUT_1  20   // Wire
-#define XSHUT_2  21   // Wire
-#define XSHUT_3   2   // Wire1
-#define XSHUT_4   3   // Wire1
+#define XSHUT_1  23   // Wire
+#define XSHUT_2  22   // Wire
+#define XSHUT_3   20   // Wire1
+#define XSHUT_4   21   // Wire1
 #define IRQ_PIN  -1
 #define LED_PIN  13
 
